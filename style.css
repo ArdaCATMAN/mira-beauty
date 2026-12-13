@@ -36,6 +36,10 @@ a{color:inherit}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .card{background:#fff;padding:28px 24px;border-radius:16px;box-shadow:0 6px 24px #0000000b;text-align:center}
 .card h3{color:var(--pink-dark);margin-bottom:10px}
+.service-cards .card{padding:0 0 24px;overflow:hidden}
+.service-img{display:block;width:100%;height:210px;object-fit:cover;margin:0 0 20px}
+.service-cards .card h3,.service-cards .card p,.service-cards .card .price{margin-left:20px;margin-right:20px}
+.service-cards .card p{min-height:48px}
 .card p{color:var(--muted);font-size:15px}
 .price{display:block;margin-top:15px;font-weight:800;color:#4b3b43}
 .feature-band{padding:48px 20px;text-align:center;background:var(--ink);color:white}
