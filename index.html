@@ -4,7 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Mira Beauty Studio | Güzelliğin Yeni Adresi</title>
+
+    <meta name="description" content="Mira Beauty Studio güzellik ve bakım merkezi. Cilt bakımı, saç bakımı, makyaj ve daha fazlası için randevu alın.">
 
     <style>
         * {
@@ -21,7 +24,7 @@
         }
 
         header {
-            background: #fff;
+            background: white;
             padding: 20px 8%;
             display: flex;
             justify-content: space-between;
@@ -29,19 +32,25 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            box-shadow: 0 2px 12px #00000010;
+            box-shadow: 0 2px 12px #00000012;
         }
 
         .logo {
             font-size: 25px;
             font-weight: bold;
             color: #bd668b;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
         }
 
         nav a {
             text-decoration: none;
             color: #444;
-            margin-left: 22px;
             font-weight: bold;
             font-size: 14px;
         }
@@ -51,18 +60,19 @@
         }
 
         section {
-            padding: 90px 10%;
-            scroll-margin-top: 75px;
+            padding: 85px 10%;
+            scroll-margin-top: 80px;
         }
 
         .hero {
-            min-height: 570px;
+            min-height: 580px;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             text-align: center;
             color: white;
+
             background:
                 linear-gradient(#381b2bb0, #381b2b99),
                 url("https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=1600&q=80")
@@ -94,7 +104,7 @@
 
         .btn:hover {
             background: #994968;
-            transform: translateY(-2px);
+            transform: translateY(-3px);
         }
 
         h2 {
@@ -182,9 +192,18 @@
         }
 
         .contact-info {
+            max-width: 700px;
+            margin: 35px auto 0;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #0000000c;
             text-align: center;
-            line-height: 2.3;
-            margin-top: 25px;
+        }
+
+        .contact-info p {
+            margin: 17px 0;
+            line-height: 1.7;
         }
 
         .contact-info a {
@@ -192,11 +211,16 @@
             text-decoration: none;
         }
 
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
         footer {
             background: #35212c;
             color: white;
             text-align: center;
             padding: 25px;
+            line-height: 1.8;
         }
 
         .whatsapp {
@@ -210,6 +234,11 @@
             border-radius: 40px;
             font-weight: bold;
             z-index: 200;
+            box-shadow: 0 4px 12px #00000030;
+        }
+
+        .whatsapp:hover {
+            background: #1da851;
         }
 
         @media(max-width: 800px) {
@@ -219,14 +248,8 @@
             }
 
             nav {
-                display: flex;
-                flex-wrap: wrap;
                 justify-content: center;
-                gap: 13px;
-            }
-
-            nav a {
-                margin: 0;
+                gap: 14px;
             }
 
             .hero h1 {
@@ -240,240 +263,305 @@
             section {
                 padding: 65px 7%;
             }
+
+            form {
+                padding: 25px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">MIRA BEAUTY</div>
+    <!-- ÜST MENÜ -->
+    <header>
+        <div class="logo">MIRA BEAUTY</div>
 
-    <nav>
-        <a href="#anasayfa">Ana Sayfa</a>
-        <a href="#hakkimizda">Hakkımızda</a>
-        <a href="#hizmetler">Hizmetlerimiz</a>
-        <a href="#randevu">Randevu</a>
-        <a href="#iletisim">İletişim</a>
-    </nav>
-</header>
+        <nav>
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#hakkimizda">Hakkımızda</a>
+            <a href="#hizmetler">Hizmetlerimiz</a>
+            <a href="#randevu">Randevu</a>
+            <a href="#iletisim">İletişim</a>
+        </nav>
+    </header>
 
-<section class="hero" id="anasayfa">
-    <h1>Güzelliğiniz Bizimle Özel</h1>
-    <p>Kendinize ayırdığınız zamanı güzelleştiriyoruz.</p>
-    <a href="#randevu" class="btn">Hemen Randevu Al</a>
-</section>
+    <!-- ANA SAYFA -->
+    <section class="hero" id="anasayfa">
+        <h1>Güzelliğiniz Bizimle Özel</h1>
 
-<section id="hakkimizda">
-    <h2>Hakkımızda</h2>
+        <p>Kendinize ayırdığınız zamanı güzelleştiriyoruz.</p>
 
-    <p class="description">
-        Mira Beauty Studio olarak güzellik ve kişisel bakım alanında
-        müşterilerimize kaliteli hizmet sunmayı amaçlıyoruz.
-        Alanında deneyimli ekibimiz, hijyenik ortamımız ve
-        müşteri memnuniyetini ön planda tutan yaklaşımımızla
-        kendinizi özel hissetmenizi sağlıyoruz.
-        <br><br>
-        Her müşterimizin ihtiyaçlarına uygun çözümler üreterek
-        güzelliğinize değer katıyoruz.
-    </p>
-</section>
+        <a href="#randevu" class="btn">
+            Hemen Randevu Al
+        </a>
+    </section>
 
-<section id="hizmetler">
-    <h2>Hizmetlerimiz</h2>
+    <!-- HAKKIMIZDA -->
+    <section id="hakkimizda">
+        <h2>Hakkımızda</h2>
 
-    <div class="services">
+        <p class="description">
+            Mira Beauty Studio olarak güzellik ve kişisel bakım
+            alanında müşterilerimize kaliteli hizmet sunmayı
+            amaçlıyoruz.
 
-        <div class="service-card">
-            <h3>Cilt Bakımı</h3>
-            <p>Cildinizin ihtiyacına uygun profesyonel bakım uygulamaları.</p>
-            <span class="price">800 TL'den başlayan fiyatlarla</span>
+            Alanında deneyimli ekibimiz, hijyenik ortamımız ve
+            müşteri memnuniyetini ön planda tutan yaklaşımımızla
+            kendinizi özel hissetmenizi sağlıyoruz.
+
+            <br><br>
+
+            Her müşterimizin ihtiyaçlarına uygun çözümler
+            üreterek güzelliğinize değer katıyoruz.
+        </p>
+    </section>
+
+    <!-- HİZMETLERİMİZ -->
+    <section id="hizmetler">
+        <h2>Hizmetlerimiz</h2>
+
+        <div class="services">
+
+            <div class="service-card">
+                <h3>Cilt Bakımı</h3>
+                <p>
+                    Cildinizin ihtiyacına uygun profesyonel
+                    bakım uygulamaları.
+                </p>
+                <span class="price">800 TL'den başlayan fiyatlarla</span>
+            </div>
+
+            <div class="service-card">
+                <h3>Manikür & Pedikür</h3>
+                <p>
+                    El ve ayak bakımınız için özenli
+                    ve hijyenik uygulamalar.
+                </p>
+                <span class="price">500 TL'den başlayan fiyatlarla</span>
+            </div>
+
+            <div class="service-card">
+                <h3>Saç Bakımı</h3>
+                <p>
+                    Saçlarınıza canlılık kazandıran
+                    bakım uygulamaları.
+                </p>
+                <span class="price">700 TL'den başlayan fiyatlarla</span>
+            </div>
+
+            <div class="service-card">
+                <h3>Kaş Tasarımı</h3>
+                <p>
+                    Yüzünüze uygun kaş şekillendirme hizmetleri.
+                </p>
+                <span class="price">350 TL'den başlayan fiyatlarla</span>
+            </div>
+
+            <div class="service-card">
+                <h3>Makyaj</h3>
+                <p>
+                    Özel günleriniz için profesyonel
+                    makyaj uygulamaları.
+                </p>
+                <span class="price">1.000 TL'den başlayan fiyatlarla</span>
+            </div>
+
+            <div class="service-card">
+                <h3>Kirpik Bakımı</h3>
+                <p>
+                    Bakışlarınızı ön plana çıkaran
+                    kirpik uygulamaları.
+                </p>
+                <span class="price">600 TL'den başlayan fiyatlarla</span>
+            </div>
+
         </div>
+    </section>
 
-        <div class="service-card">
-            <h3>Manikür & Pedikür</h3>
-            <p>El ve ayak bakımınız için özenli ve hijyenik uygulamalar.</p>
-            <span class="price">500 TL'den başlayan fiyatlarla</span>
-        </div>
+    <!-- RANDEVU -->
+    <section class="appointment" id="randevu">
+        <h2>Online Randevu</h2>
 
-        <div class="service-card">
-            <h3>Saç Bakımı</h3>
-            <p>Saçlarınıza canlılık kazandıran bakım uygulamaları.</p>
-            <span class="price">700 TL'den başlayan fiyatlarla</span>
-        </div>
-
-        <div class="service-card">
-            <h3>Kaş Tasarımı</h3>
-            <p>Yüzünüze uygun kaş şekillendirme hizmetleri.</p>
-            <span class="price">350 TL'den başlayan fiyatlarla</span>
-        </div>
-
-        <div class="service-card">
-            <h3>Makyaj</h3>
-            <p>Özel günleriniz için profesyonel makyaj uygulamaları.</p>
-            <span class="price">1.000 TL'den başlayan fiyatlarla</span>
-        </div>
-
-        <div class="service-card">
-            <h3>Kirpik Bakımı</h3>
-            <p>Bakışlarınızı ön plana çıkaran kirpik uygulamaları.</p>
-            <span class="price">600 TL'den başlayan fiyatlarla</span>
-        </div>
-
-    </div>
-</section>
-
-<section class="appointment" id="randevu">
-    <h2>Online Randevu</h2>
-
-    <p class="description">
-        Randevunuzu oluşturmak için aşağıdaki bilgileri doldurun.
-        Talebiniz WhatsApp üzerinden bize iletilecektir.
-    </p>
-
-    <form id="appointmentForm">
-
-        <input type="text" id="name"
-            placeholder="Adınız Soyadınız" required>
-
-        <input type="tel" id="phone"
-            placeholder="Telefon Numaranız" required>
-
-        <select id="service" required>
-            <option value="">Hizmet Seçiniz</option>
-            <option>Cilt Bakımı</option>
-            <option>Manikür & Pedikür</option>
-            <option>Saç Bakımı</option>
-            <option>Kaş Tasarımı</option>
-            <option>Makyaj</option>
-            <option>Kirpik Bakımı</option>
-        </select>
-
-        <input type="date" id="date" required>
-
-        <select id="time" required>
-            <option value="">Saat Seçiniz</option>
-            <option>10:00</option>
-            <option>11:00</option>
-            <option>12:00</option>
-            <option>13:00</option>
-            <option>14:00</option>
-            <option>15:00</option>
-            <option>16:00</option>
-            <option>17:00</option>
-        </select>
-
-        <textarea id="note"
-            placeholder="Eklemek istediğiniz not (isteğe bağlı)"></textarea>
-
-        <button type="submit" class="btn">
-            WhatsApp ile Randevu Oluştur
-        </button>
-
-    </form>
-</section>
-
-
-<section id="iletisim">
-    <h2>İletişim</h2>
-
-    <p class="description">
-        Sorularınız ve bilgi almak istediğiniz konular için
-        bizimle iletişime geçebilirsiniz.
-    </p>
-
-    <div class="contact-info">
-        <p><strong>Telefon:</strong> 0541 617 8581</p>
-
-        <p><strong>E-posta:</strong>
-            <a href="mailto:ardaayaz010@gmail.com">
-                ardaayaz010@gmail.com
-            </a>
+        <p class="description">
+            Randevu talebinizi oluşturmak için aşağıdaki
+            bilgileri doldurun.
+            Talebiniz WhatsApp üzerinden bize iletilecektir.
         </p>
 
-        <p><strong>Adres:</strong>
-            Kırklareli, Lüleburgaz, Atatürk Mahallesi,
-            Zübeyde Hanım Sokak
+        <form id="appointmentForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Adınız Soyadınız"
+                required
+            >
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Telefon Numaranız"
+                required
+            >
+
+            <select id="service" required>
+                <option value="">Hizmet Seçiniz</option>
+                <option>Cilt Bakımı</option>
+                <option>Manikür & Pedikür</option>
+                <option>Saç Bakımı</option>
+                <option>Kaş Tasarımı</option>
+                <option>Makyaj</option>
+                <option>Kirpik Bakımı</option>
+            </select>
+
+            <input
+                type="date"
+                id="date"
+                required
+            >
+
+            <select id="time" required>
+                <option value="">Saat Seçiniz</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>12:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+                <option>17:00</option>
+            </select>
+
+            <textarea
+                id="note"
+                placeholder="Eklemek istediğiniz not (isteğe bağlı)"
+            ></textarea>
+
+            <button type="submit" class="btn">
+                WhatsApp ile Randevu Oluştur
+            </button>
+
+        </form>
+    </section>
+
+    <!-- İLETİŞİM -->
+    <section id="iletisim">
+        <h2>İletişim</h2>
+
+        <p class="description">
+            Sorularınız ve bilgi almak istediğiniz konular için
+            bizimle iletişime geçebilirsiniz.
         </p>
 
-        <p><strong>Çalışma Saatleri:</strong> 10:00 - 18:00</p>
+        <div class="contact-info">
 
-        <p>
-            <a href="https://wa.me/905416178581" target="_blank">
-                WhatsApp Üzerinden Bize Ulaşın
-            </a>
-        </p>
-    </div>
-</section>
-    <p class="description">
-        Sorularınız ve bilgi almak istediğiniz konular için
-        bizimle iletişime geçebilirsiniz.
-    </p>
+            <p>
+                <strong>Telefon:</strong>
+                <a href="tel:+905416178581">
+                    0541 617 8581
+                </a>
+            </p>
 
-    <div class="contact-info">
-        <p><strong>Telefon:</strong> 0555 111 22 33</p>
-        <p><strong>E-posta:</strong> info@mirabeauty.com</p>
-        <p><strong>Adres:</strong> Kadıköy / İstanbul</p>
-        <p><strong>Çalışma Saatleri:</strong> 10:00 - 18:00</p>
-        <p>
-            <a href="https://wa.me/905551112233" target="_blank">
-                WhatsApp Üzerinden Bize Ulaşın
-            </a>
-        </p>
-    </div>
-</section>
+            <p>
+                <strong>E-posta:</strong>
+                <a href="mailto:ardaayaz010@gmail.com">
+                    ardaayaz010@gmail.com
+                </a>
+            </p>
 
-<footer>
-    <p>© 2026 Mira Beauty Studio - Tüm Hakları Saklıdır.</p>
-    <p>Güzelliğinize Değer Katıyoruz.</p>
-</footer>
+            <p>
+                <strong>Adres:</strong>
+                Kırklareli, Lüleburgaz, Atatürk Mahallesi,
+                Zübeyde Hanım Sokak
+            </p>
 
-<a class="whatsapp"
-   href="https://wa.me/905551112233"
-   target="_blank">
-    WhatsApp
-</a>
+            <p>
+                <strong>Çalışma Saatleri:</strong>
+                10:00 - 18:00
+            </p>
 
-<script>
-    // Geçmiş tarihlerin seçilmesini engelle
-    const dateInput = document.getElementById("date");
-    const today = new Date();
-    const localToday = new Date(
-        today.getTime() - today.getTimezoneOffset() * 60000
-    ).toISOString().split("T")[0];
+            <p>
+                <a
+                    href="https://wa.me/905416178581"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    WhatsApp Üzerinden Bize Ulaşın
+                </a>
+            </p>
 
-    dateInput.min = localToday;
+        </div>
+    </section>
 
-    // Randevu bilgilerini WhatsApp'a gönder
-    document.getElementById("appointmentForm")
-        .addEventListener("submit", function(event) {
+    <!-- ALT BİLGİ -->
+    <footer>
+        <p>© 2026 Mira Beauty Studio - Tüm Hakları Saklıdır.</p>
+        <p>Güzelliğinize Değer Katıyoruz.</p>
+    </footer>
 
-        event.preventDefault();
+    <!-- SABİT WHATSAPP BUTONU -->
+    <a
+        class="whatsapp"
+        href="https://wa.me/905416178581"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        WhatsApp
+    </a>
 
-        const name = document.getElementById("name").value;
-        const phone = document.getElementById("phone").value;
-        const service = document.getElementById("service").value;
-        const date = document.getElementById("date").value;
-        const time = document.getElementById("time").value;
-        const note = document.getElementById("note").value;
+    <!-- JAVASCRIPT -->
+    <script>
 
-        const message =
-            "Merhaba, randevu talebinde bulunmak istiyorum.%0A%0A" +
-            "Ad Soyad: " + encodeURIComponent(name) + "%0A" +
-            "Telefon: " + encodeURIComponent(phone) + "%0A" +
-            "Hizmet: " + encodeURIComponent(service) + "%0A" +
-            "Tarih: " + encodeURIComponent(date) + "%0A" +
-            "Saat: " + encodeURIComponent(time) + "%0A" +
-            "Not: " + encodeURIComponent(note);
+        // Geçmiş tarihlerin seçilmesini engelle
 
-       const whatsappNumber = "905416178581";
+        const dateInput = document.getElementById("date");
 
-        window.open(
-            "https://wa.me/" + whatsappNumber + "?text=" + message,
-            "_blank"
-        );
-    });
-</script>
+        const today = new Date();
+
+        const localToday = new Date(
+            today.getTime() - today.getTimezoneOffset() * 60000
+        ).toISOString().split("T")[0];
+
+        dateInput.min = localToday;
+
+
+        // Randevu bilgilerini WhatsApp'a gönder
+
+        document.getElementById("appointmentForm")
+            .addEventListener("submit", function(event) {
+
+                event.preventDefault();
+
+                const name = document.getElementById("name").value;
+                const phone = document.getElementById("phone").value;
+                const service = document.getElementById("service").value;
+                const date = document.getElementById("date").value;
+                const time = document.getElementById("time").value;
+                const note = document.getElementById("note").value;
+
+                const message =
+                    "Merhaba, randevu talebinde bulunmak istiyorum.\n\n" +
+                    "Ad Soyad: " + name + "\n" +
+                    "Telefon: " + phone + "\n" +
+                    "Hizmet: " + service + "\n" +
+                    "Tarih: " + date + "\n" +
+                    "Saat: " + time + "\n" +
+                    "Not: " + note;
+
+                const whatsappNumber = "905416178581";
+
+                const whatsappURL =
+                    "https://wa.me/" +
+                    whatsappNumber +
+                    "?text=" +
+                    encodeURIComponent(message);
+
+                window.open(whatsappURL, "_blank");
+
+            });
+
+    </script>
 
 </body>
 </html>
